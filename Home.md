@@ -11,4 +11,6 @@
 
 ## Output
 
+<img width="542" alt="Screenshot 2023-12-07 235620" src="https://github.com/pauprieto/bash-script_clear-TMP-files/assets/61222384/564cab3c-1c60-44aa-987c-a4953e439b0d">
+
 
